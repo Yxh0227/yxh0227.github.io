@@ -1,0 +1,118 @@
+:root {
+  --ink: #172943;
+  --text: #344154;
+  --muted: #58677b;
+  --link: #205b94;
+  --line: #dce4ec;
+}
+* { box-sizing: border-box }
+html { background: #fff; scroll-padding-top: 88px; -webkit-text-size-adjust: 100% }
+body { margin: 0; color: var(--text); font-family: "Trebuchet MS", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased }
+h1, h2, h3, p, figure, ul { margin: 0 }
+h3, p, li { text-wrap: pretty }
+time { white-space: nowrap }
+a { color: var(--link); text-decoration: none; text-underline-offset: .2em }
+a:hover, a:focus-visible { text-decoration: underline; color: #103e70 }
+a:focus-visible, button:focus-visible { outline: 3px solid #6ba0d4; outline-offset: 4px; border-radius: 3px }
+img { max-width: 100%; display: block; height: auto }
+strong { font-weight: 700; color: var(--ink) }
+.wrap { width: min(1110px, 91%); margin-inline: auto }
+header { position: sticky; top: 0; z-index: 3; border-bottom: 1px solid var(--line); background: #fff }
+nav { min-height: 64px; display: flex; align-items: center; gap: clamp(22px, 3vw, 38px) }
+nav a { font-size: .9rem; color: #44536a; padding-block: 10px }
+.brand { font-size: 1rem; font-weight: 700; color: var(--ink); margin-right: auto }
+main { display: grid; grid-template-columns: 212px minmax(0, 1fr); align-items: start; gap: clamp(32px, 4.5vw, 60px); padding-block: 42px 48px }
+aside { text-align: center; position: sticky; top: 106px; padding-top: 3px }
+.portrait { width: 184px; margin-inline: auto; border-radius: 50%; box-shadow: 0 0 0 4px white, 0 0 0 5px #dae3ec; aspect-ratio: 1; object-fit: cover }
+h1, h2, h3 { color: var(--ink); line-height: 1.25; font-weight: 700 }
+h1 { margin: 23px 0 8px; font-size: 1.5rem }
+.identity { font-size: .9rem }
+.identity p { color: var(--muted); font-weight: 700 }
+.contact, .paper-links { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; font-size: .9rem }
+.contact { margin-top: 16px; justify-content: center }
+.contact a, .paper-links a { display: inline-flex; align-items: center; gap: 7px; min-height: 32px }
+.contact svg, .paper-links svg { width: 17px; height: 17px; flex-shrink: 0 }
+.content { min-width: 0 }
+section + section { margin-top: 30px }
+h2 { display: flex; align-items: center; gap: 18px; font-size: 1.48rem; margin-bottom: 14px }
+h2::after { content: ""; height: 1px; flex: 1; background: var(--line); margin-top: 5px }
+#about { font-size: 1rem }
+#about p + p { margin-top: .75rem }
+article { display: grid; grid-template-columns: 39% minmax(0, 1fr); gap: clamp(18px, 2vw, 28px); align-items: center }
+figure a { display: block; border: 1px solid var(--line); border-radius: 7px; padding: 5px; cursor: zoom-in }
+figure a:hover { border-color: #8eacc9 }
+.venue { color: #184f86; font-size: .66rem; font-weight: 700; display: inline-block; padding: .12rem .42rem; background: #eaf2fb; border-radius: 4px }
+h3 { font-size: 1rem }
+article h3 { margin: 6px 0 7px }
+article h3 a { color: #183f6a }
+.authors { font-size: .75rem; line-height: 1.4; color: #455266 }
+.note { font-size: .75rem; color: var(--muted); margin-top: 3px }
+.summary { font-size: .8rem; margin-top: 8px }
+.paper-links { margin-top: 6px; font-size: .75rem; font-weight: 700 }
+.schools { display: grid; gap: 17px }
+.school { display: grid; grid-template-columns: 50px 1fr auto; align-items: center; column-gap: 16px }
+.school img { margin: auto; height: 48px; width: auto }
+.degree { color: var(--muted); font-size: .9rem; margin-top: 3px }
+.internship { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 5px 16px }
+.internship h3 span { font-size: .94rem; font-weight: 400; color: var(--text); margin-left: 12px }
+.dates { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; white-space: nowrap }
+ul { padding-left: 1.1rem; font-size: .96rem }
+li { padding-left: 5px }
+li + li { margin-top: 4px }
+li::marker { color: var(--link) }
+dialog { width: min(1100px,94vw); max-width: none; padding: 0; border: none; border-radius: 9px; color: var(--ink) }
+dialog::backdrop { background: rgb(12 26 47 / 66%) }
+dialog img { max-height: 77vh; width: 100%; object-fit: contain }
+dialog form { display: flex; justify-content: space-between; align-items: center; padding: 8px 14px; border-bottom: 1px solid var(--line); font-weight: 600 }
+button { background: white; border: none; color: var(--link); font: inherit; cursor: pointer; padding: 5px 10px }
+@media (min-width: 761px) and (max-width: 1000px) {
+  main { grid-template-columns: 180px 1fr; gap: 28px }
+  .portrait { width: 152px }
+  article { grid-template-columns: 36% 1fr; column-gap: 18px }
+  .school { column-gap: 10px }
+}
+@media (max-width: 760px) {
+  .wrap { width: min(90%, 640px) }
+  nav.wrap { min-height: 50px; justify-content: space-between; gap: 5px; width: min(94%, 640px); flex-wrap: wrap }
+  nav a { font-size: clamp(.74rem, 3.65vw, .9rem) }
+  .brand { display: none }
+  html { scroll-padding-top: 65px }
+  main { display: block; padding-block: 26px 38px }
+  aside { position: static; display: flex; justify-content: flex-start; align-items: center; gap: 7%; text-align: left; margin: 0 0 29px 5px; padding: 0 }
+  .portrait { width: clamp(88px, 29vw, 141px); margin: 0 }
+  h1 { font-size: 1.3rem; margin: 0 0 5px }
+  .contact { justify-content: start; gap: 14px; margin-top: 6px; font-size: .86rem }
+  .contact a { gap: 5px }
+  h2 { margin-bottom: 12px; gap: 12px }
+  section + section { margin-top: 25px }
+  article { grid-template-columns: 1fr; gap: 13px }
+  figure { width: min(100%, 415px); margin-inline: auto }
+  .school { grid-template-columns: 40px 1fr; column-gap: 13px }
+  .school img { height: 39px; grid-row: span 2 }
+  .dates { font-size: .83rem }
+  .internship { flex-direction: column; align-items: flex-start }
+  .paper-links { gap: 24px }
+}
+@media (max-width: 500px) {
+  nav.wrap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; padding-block: 3px; text-align: center }
+  nav a { padding-block: 7px; font-size: .86rem }
+  html { scroll-padding-top: 90px }
+}
+@media (max-width: 352px) {
+  .contact { gap: 10px }
+  .contact svg { width: 14px }
+  aside { gap: 6% }
+}
+@media print {
+  header, dialog { display: none }
+  main.wrap { width: 100%; display: block; padding: 0 }
+  aside { display: flex; position: static; text-align: left; gap: 26px; margin: 0 0 20px }
+  .contact { margin: 0; justify-content: flex-start }
+  .portrait { width: 105px; height: 105px; margin: 6px 0 }
+  h1 { margin: 0 }
+  article { display: grid; grid-template-columns: 30% 1fr }
+  section { break-inside: avoid }
+  section + section { margin-top: 16px }
+  h2 { margin-bottom: 8px }
+  html { font-size: 13px }
+}
