@@ -41,7 +41,7 @@ h2::after { content: ""; height: 1px; flex: 1; background: var(--line); margin-t
 article { display: grid; grid-template-columns: 39% minmax(0, 1fr); gap: clamp(18px, 2vw, 28px); align-items: center }
 figure button { display: block; width: 100%; border: 1px solid var(--line); border-radius: 7px; padding: 5px; cursor: zoom-in }
 figure button:hover { border-color: #8eacc9 }
-.venue { color: #184f86; font-size: .66rem; font-weight: 700; display: inline-block; padding: .12rem .42rem; background: #eaf2fb; border-radius: 4px }
+.venue { color: #184f86; font-size: .82rem; font-weight: 700; display: inline-block; padding: .16rem .52rem; background: #eaf2fb; border-radius: 4px }
 h3 { font-size: 1rem }
 article h3 { margin: 6px 0 7px; color: var(--ink) }
 .authors { font-size: .75rem; line-height: 1.4; color: #455266 }
@@ -49,6 +49,7 @@ article h3 { margin: 6px 0 7px; color: var(--ink) }
 .paper-link { display: inline-block; margin-top: 4px; padding-block: 5px; font-size: .88rem; font-weight: 700; text-decoration: underline }
 .entry { display: grid; grid-template-columns: max-content 1fr; align-items: baseline; gap: 0 1rem }
 .history li + li { margin-top: 8px }
+.rank { white-space: nowrap }
 .dates {
   display: inline-grid;
   grid-template-columns: 4.35em 1.45em 4.35em;
