@@ -29,8 +29,8 @@
            src="./images/profile-xinhao-yang.jpg">
       <div class="identity">
         <h1>Xinhao Yang</h1>
-        <p>Master’s Student</p>
-        <a href="https://www.nju.edu.cn/" target="_blank" rel="noopener noreferrer">Nanjing University</a>
+        <p class="role">Master’s Student</p>
+        <p>Nanjing University</p>
         <div class="contact">
           <a href="mailto:xinhaoyang@smail.nju.edu.cn" title="xinhaoyang@smail.nju.edu.cn">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2.6"/><path d="m3 6 9 7 9-7"/></svg>Email
@@ -45,7 +45,7 @@
     <div class="content">
       <section id="about">
         <h2>About Me</h2>
-        <p>I’m a master’s student in Control Engineering at <a href="https://www.nju.edu.cn/" target="_blank" rel="noopener noreferrer">Nanjing University</a>.</p>
+        <p>I’m a master’s student in Control Engineering at Nanjing University.</p>
         <p>My research focuses on <strong>embodied AI</strong> and <strong>reinforcement learning</strong>. I study how robots can follow precise instructions about where to place an object or how far to move it.</p>
       </section>
 
@@ -53,56 +53,49 @@
         <h2>Publication</h2>
         <article>
           <figure>
-            <a href="./images/t3dp.png" aria-label="Enlarge the T3DP figure" title="Enlarge figure">
+            <button type="button" aria-label="Enlarge the T3DP figure" aria-haspopup="dialog" title="Enlarge figure">
               <img width="1714" height="1026" alt="T3DP aligns the words pick, place and target with distinct stages of a robot’s motion."
                    src="./images/t3dp.png">
-            </a>
+            </button>
           </figure>
           <div>
             <span class="venue">ICLR 2027</span>
-            <h3><a href="https://arxiv.org/abs/2609.39599" target="_blank" rel="noopener noreferrer">Text-to-3D Policy: Fine-Grained Language-Behavior Alignment for Unseen Specification Generalization</a></h3>
+            <h3>Text-to-3D Policy: Fine-Grained Language-Behavior Alignment for Unseen Specification Generalization</h3>
             <p class="authors"><strong>Xinhao Yang</strong>, Wenhao Wu, Ning Lv, Yanshen Ding, Zhenhong Sun, Daoyi Dong, Chunlin Chen, Zhi Wang</p>
             <p class="summary">T3DP aligns instruction tokens with segments of robot behavior so 3D visuomotor policies can follow fine-grained instructions they did not encounter during training.</p>
-            <div class="paper-links">
-              <a href="https://arxiv.org/pdf/2609.39599" target="_blank" rel="noopener noreferrer">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/></svg>Paper (PDF)
-              </a>
-              <a href="https://arxiv.org/abs/2609.39599" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>
-            </div>
+            <a class="paper-link" href="https://arxiv.org/pdf/2609.39599" target="_blank" rel="noopener noreferrer">Paper</a>
           </div>
         </article>
       </section>
 
       <section id="education">
         <h2>Education</h2>
-        <div class="schools">
-          <div class="school">
-            <img alt="" width="128" height="160"
-                 src="./images/nju-seal.png">
-            <div>
-              <h3>Nanjing University</h3>
-              <p class="degree">M.Eng. in Control Engineering</p>
+        <ul class="history">
+          <li>
+            <div class="entry">
+              <span class="dates"><time datetime="2025-09">Sep 2025</time> <span>–</span> <span>Present</span></span>
+              <span><strong>Nanjing University</strong>, M.Eng. in Control Engineering</span>
             </div>
-            <span class="dates"><time datetime="2025-09">Sep 2025</time> <span>–</span> <span>Present</span></span>
-          </div>
-          <div class="school">
-            <img alt="" width="160" height="160"
-                 src="./images/cqu-seal.png">
-            <div>
-              <h3>Chongqing University</h3>
-              <p class="degree">B.Eng. in Automation</p>
+          </li>
+          <li>
+            <div class="entry">
+              <span class="dates"><time datetime="2021-09">Sep 2021</time> <span>–</span> <time datetime="2025-06">Jun 2025</time></span>
+              <span><strong>Chongqing University</strong>, B.Eng. in Automation</span>
             </div>
-            <span class="dates"><time datetime="2021-09">Sep 2021</time> <span>–</span> <time datetime="2025-06">Jun 2025</time></span>
-          </div>
-        </div>
+          </li>
+        </ul>
       </section>
 
       <section id="internships">
         <h2>Internships</h2>
-        <div class="internship">
-          <h3><a href="https://www.momenta.cn/" target="_blank" rel="noopener noreferrer">Momenta</a> <span>PnC R&amp;D Intern</span></h3>
-          <span class="dates"><time datetime="2026-10">Oct 2026</time> <span>–</span> <span>Present</span></span>
-        </div>
+        <ul class="history">
+          <li>
+            <div class="entry">
+              <span class="dates"><time datetime="2026-10">Oct 2026</time> <span>–</span> <span>Present</span></span>
+              <span><strong>Momenta</strong>, PnC R&amp;D Intern</span>
+            </div>
+          </li>
+        </ul>
       </section>
 
       <section id="competitions">
@@ -126,12 +119,10 @@
     <form method="dialog"><span>Text-to-3D Policy</span><button autofocus>Close ×</button></form>
   </dialog>
   <script>
-    const figure = document.querySelector('figure a');
+    const figure = document.querySelector('figure button');
     const viewer = document.querySelector('dialog');
     if (typeof viewer.showModal === 'function') {
-      figure.addEventListener('click', event => {
-        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
+      figure.addEventListener('click', () => {
         if (!viewer.querySelector('img')) viewer.append(figure.querySelector('img').cloneNode());
         viewer.showModal();
       });
